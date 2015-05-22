@@ -1,0 +1,1 @@
+<a href="http://smartucak.com" target="_blank">uçak bileti</a>
